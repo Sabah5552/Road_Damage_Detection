@@ -1,0 +1,6 @@
+ultralytics>=8.3
+streamlit>=1.40
+opencv-python-headless
+pandas
+numpy
+pillow
